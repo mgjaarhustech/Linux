@@ -1,5 +1,5 @@
 # Opgave
-På jeres Linux maskine skal i færdiggøre koden og skrive en makefile.
+På din Linux maskine skal du færdiggøre koden og skrive en makefile.<br>
 I aflevere på github classroom
 
 ### Mål
@@ -33,9 +33,12 @@ make clean        # sletter build/-artefakter
 ```
 
 ### Hjælp
+For at du kan kompile dit program og bruge make skal du have installeret de nødvendige tools på din Linux maskine.<br>
+Det er: g++, make og ar. På Ubuntu kan det gøres med "sudo apt install -y build-essential"
+
 Hvis du bruger f.eks. VS Code være opmærksom på at TAB er TAB og ikke mellemrum og LF linjeafslutninger (ikke CRLF).<br>
-I kan bruge de 3 eksempler til at hjælpe dig med at bygge en makefile.<br>
-I kan også bruge følgende site https://makefiletutorial.com/
+Du kan bruge de 3 eksempler til at hjælpe dig med at bygge en makefile.<br>
+Du kan også bruge følgende site https://makefiletutorial.com/ eller andre hjælpemidler.
 
 Du kan bruge følgende til at lave en selvkontrol
 ```bash
