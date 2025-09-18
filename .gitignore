@@ -1,0 +1,51 @@
+# Build output (out-of-tree builds recommended)
+build/
+bin/
+obj/
+out/
+dist/
+
+# Objects, libs, shared objects
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.so.*
+
+# Precompiled headers & deps
+*.gch
+*.pch
+*.d
+
+# Coverage / profiling
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+
+# Crash/core dumps
+core
+*.stackdump
+
+# Tooling / IDE / LSP
+compile_commands.json
+.clangd/
+.clang-tidy.cache
+.vscode/
+.idea/
+.cache/
+
+# Editor backups
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# (Windows cross-builds)
+*.exe
+*.dll
+*.lib
+*.obj
