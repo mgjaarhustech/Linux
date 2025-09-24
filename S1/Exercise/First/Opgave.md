@@ -4,8 +4,8 @@ I aflevere på github classroom
 
 ### Mål
 
-Du har fået et lille C++ projekt med nogle headerfiler i include/ og sourcefiler i src/
-Der er også en tom Makefile som det er din opgave at skrive så den gør følgende:
+Du har fået et lille C++ projekt med nogle headerfiler i include/ og sourcefiler i src/. Der er også en tom Makefile.<br>
+Din opgave er at skrive sourcefilerne og makefilen således at makefilen gør følgende:
 - Kompilere hver .cpp til sin egen objektfil (.o)
 - Samler en statisk bibliotekfil (.a)
 - Linker eksekverbare programmer
